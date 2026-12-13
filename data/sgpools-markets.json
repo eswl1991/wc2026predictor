@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:24:53.143Z",
+  "generatedAt": "2026-12-13T12:52:56.860Z",
   "sourceUrl": "https://online.singaporepools.com/en/sports",
   "competitionUrl": "https://online.singaporepools.com/en/sports/competition/171/football/world/w-cup",
   "mode": "availability_only",
@@ -75,7 +75,7 @@
       "ok": true,
       "status": 200,
       "contentType": "text/html; charset=utf-8",
-      "bytes": 1007,
+      "bytes": 1004,
       "error": null
     },
     {
